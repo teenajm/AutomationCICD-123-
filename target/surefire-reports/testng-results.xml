@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="3" failed="1" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-28T14:16:46 IST" name="Suite" finished-at="2026-01-28T14:18:14 IST" duration-ms="87607">
+    <groups>
+    </groups>
+    <test started-at="2026-01-28T14:16:46 IST" name="SubmitOrder Test" finished-at="2026-01-28T14:18:03 IST" duration-ms="76425">
+      <class name="LetShop.TestComponent.sELENIUMlOGINpAGE">
+        <test-method is-config="true" signature="launchPage()[pri:0, instance:LetShop.TestComponent.sELENIUMlOGINpAGE@7c37508a]" started-at="2026-01-28T14:16:47 IST" name="launchPage" finished-at="2026-01-28T14:16:56 IST" duration-ms="8953" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchPage -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:LetShop.TestComponent.sELENIUMlOGINpAGE@7c37508a]" started-at="2026-01-28T14:16:56 IST" name="submitOrder" data-provider="getData" finished-at="2026-01-28T14:17:42 IST" duration-ms="46461" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{email=rahultina@gmail.com, productName=ZARA COAT 3, Password=Rahultina@123}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of all [] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.16.0', revision: '15400459dd*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.97, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\SEBAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61568}, goog:processID: 22884, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61568/devtoo..., se:cdpVersion: 144.0.7559.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dda793369e28abd17452503eebe185c8]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all [] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.16.0', revision: '15400459dd*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.97, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\SEBAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61568}, goog:processID: 22884, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61568/devtoo..., se:cdpVersion: 144.0.7559.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dda793369e28abd17452503eebe185c8
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
+at org.apache.maven.archetypes.SeleniumFrameworkdesign1.CheckoutPage.selectCountry(CheckoutPage.java:37)
+at LetShop.TestComponent.sELENIUMlOGINpAGE.submitOrder(sELENIUMlOGINpAGE.java:63)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="launchPage()[pri:0, instance:LetShop.TestComponent.sELENIUMlOGINpAGE@7c37508a]" started-at="2026-01-28T14:17:42 IST" name="launchPage" finished-at="2026-01-28T14:17:44 IST" duration-ms="1664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchPage -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:LetShop.TestComponent.sELENIUMlOGINpAGE@7c37508a]" started-at="2026-01-28T14:17:44 IST" name="submitOrder" data-provider="getData" finished-at="2026-01-28T14:18:03 IST" duration-ms="18674" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{email=PriyaMohan12@gmail.com, productName=ADIDAS ORIGINAL, Password=Priya@123}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method signature="orderHistoryTest()[pri:0, instance:LetShop.TestComponent.sELENIUMlOGINpAGE@7c37508a]" started-at="2026-01-28T14:18:03 IST" name="orderHistoryTest" finished-at="2026-01-28T14:18:03 IST" depends-on-methods="LetShop.TestComponent.sELENIUMlOGINpAGE.submitOrder" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method LetShop.TestComponent.sELENIUMlOGINpAGE.orderHistoryTest() on instance LetShop.TestComponent.sELENIUMlOGINpAGE@7c37508a depends on not successfully finished methods 
+[LetShop.TestComponent.sELENIUMlOGINpAGE.submitOrder() on instance LetShop.TestComponent.sELENIUMlOGINpAGE@7c37508a]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method LetShop.TestComponent.sELENIUMlOGINpAGE.orderHistoryTest() on instance LetShop.TestComponent.sELENIUMlOGINpAGE@7c37508a depends on not successfully finished methods 
+[LetShop.TestComponent.sELENIUMlOGINpAGE.submitOrder() on instance LetShop.TestComponent.sELENIUMlOGINpAGE@7c37508a]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:157)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderHistoryTest -->
+      </class> <!-- LetShop.TestComponent.sELENIUMlOGINpAGE -->
+    </test> <!-- SubmitOrder Test -->
+    <test started-at="2026-01-28T14:18:03 IST" name="Error Validation Test" finished-at="2026-01-28T14:18:14 IST" duration-ms="10802">
+      <class name="LetShop.TestComponent.ErrorValidations">
+        <test-method is-config="true" signature="launchPage()[pri:0, instance:LetShop.TestComponent.ErrorValidations@6f43c82]" started-at="2026-01-28T14:18:03 IST" name="launchPage" finished-at="2026-01-28T14:18:06 IST" duration-ms="3316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchPage -->
+        <test-method signature="LoginErrorValidations()[pri:0, instance:LetShop.TestComponent.ErrorValidations@6f43c82]" started-at="2026-01-28T14:18:06 IST" name="LoginErrorValidations" finished-at="2026-01-28T14:18:07 IST" duration-ms="395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorValidations -->
+        <test-method is-config="true" signature="launchPage()[pri:0, instance:LetShop.TestComponent.ErrorValidations@6f43c82]" started-at="2026-01-28T14:18:07 IST" name="launchPage" finished-at="2026-01-28T14:18:12 IST" duration-ms="4867" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchPage -->
+        <test-method signature="ProductErrorValidations()[pri:0, instance:LetShop.TestComponent.ErrorValidations@6f43c82]" started-at="2026-01-28T14:18:12 IST" name="ProductErrorValidations" finished-at="2026-01-28T14:18:14 IST" duration-ms="2221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ProductErrorValidations -->
+      </class> <!-- LetShop.TestComponent.ErrorValidations -->
+    </test> <!-- Error Validation Test -->
+  </suite> <!-- Suite -->
+</testng-results>
